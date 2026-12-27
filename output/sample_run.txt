@@ -1,0 +1,54 @@
+
+===== SPAM MESSAGE DETECTION =====
+
+First five rows:
+  label                                            message  message_length
+0  spam  Congratulations! You have won a free vacation....              76
+1  spam  URGENT: Your account has been selected for a c...              79
+2  spam  Claim your exclusive gift card today. Click th...              67
+3  spam  Win a brand new smartphone by entering our luc...              58
+4  spam  Limited time offer! Get cheap loans instantly....              59
+
+Dataset size: 120 messages
+
+Messages in each class:
+label
+spam    60
+ham     60
+Name: count, dtype: int64
+Figure(600x400)
+Figure(700x400)
+
+===== MODEL EVALUATION =====
+Accuracy:  93.33%
+Precision (spam): 88.24%
+Recall (spam):    100.00%
+F1-score (spam):  93.75%
+
+Detailed classification report:
+              precision    recall  f1-score   support
+
+         ham       1.00      0.87      0.93        15
+        spam       0.88      1.00      0.94        15
+
+    accuracy                           0.93        30
+   macro avg       0.94      0.93      0.93        30
+weighted avg       0.94      0.93      0.93        30
+
+Figure(500x400)
+
+===== TRY YOUR OWN MESSAGE =====
+Enter a message to check (or press Enter to skip): 
+Finished. Graphs and evaluation_scores.csv are saved in the outputs folder.
+
+--- STDERR ---
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
